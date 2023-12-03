@@ -7,7 +7,7 @@ With AWS Identity and Access Management (IAM), you can specify who or what can a
 
 **## Install aws cli**
 
-[aws cli](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+
 
 ## **Baise configuration IAM in local system**
 

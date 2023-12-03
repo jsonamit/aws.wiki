@@ -5,7 +5,7 @@ With AWS Identity and Access Management (IAM), you can specify who or what can a
 
 <img width="1176" alt="Screenshot 2023-12-03 at 8 30 47 PM" src="https://github.com/jsonamit/aws/assets/24407167/3a2ddd64-fb72-4c9a-9687-73c3c7e7b114">
 
-**## Install aws cli**
+## **Install aws cli**
 
 [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 

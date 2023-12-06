@@ -16,8 +16,6 @@
 
 **5. If you want to check hidden files**
 
-
-
 `ls -a`
 
 **6. For making dir**
@@ -78,7 +76,9 @@ Linux ssh command is used to create a remote connection through the ssh protocol
 **17. Directory permissions in Linux**
 
 `chmod: (Changes the mode, or security permissions, of files)`
+
 `chown: (Changes the ownership of files)`
+
 `chgrp: (Changes the group of files)`
 
 <img width="841" alt="Screenshot 2023-12-06 at 11 08 06 PM" src="https://github.com/jsonamit/aws/assets/24407167/042edba7-5d7d-4332-a142-e7ccc2c1d8ef">

@@ -1,10 +1,8 @@
 **1. Unrar file**
-
 `unrar x volname.part001.rar /dir1/*`
 
 **2. For checking dir**
-
-ls
+`ls`
 
 **3. If you want to make zip**
 

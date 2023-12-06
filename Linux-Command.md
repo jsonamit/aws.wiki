@@ -35,3 +35,11 @@ after type nano press enter then write your content.after typed all content pres
 **9. The cp and mv commands**
 
 cp source destination
+
+**10. cat Command**
+
+cat <file name>
+
+**11. cp command**
+
+cp <existing file name> <new file name> 

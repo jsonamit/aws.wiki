@@ -34,4 +34,4 @@ after type nano press enter then write your content.after typed all content pres
 
 **9. The cp and mv commands**
 
-cp <source> <destination>
+cp source destination

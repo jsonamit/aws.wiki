@@ -5,3 +5,23 @@
 **Install PM2**
 
 `sudo npm install pm2 -g`
+
+OR
+
+`yarn global add pm2`
+
+**Start, Stop, Restart & Kill your App**
+
+`pm2 kill #kills all pm2 worker`
+
+**Reloading your App**
+
+`pm2 reload all`
+
+**Restarting your App**
+
+`pm2 restart all`
+
+**List Processes**
+
+`pm2 list`

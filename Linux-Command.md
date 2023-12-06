@@ -1,4 +1,5 @@
 **1. Unrar file**
+
 unrar x volname.part001.rar /dir1/*
 
 **2. For checking dir**
@@ -49,21 +50,25 @@ command | grep searchWord
 cat marks.txt | grep 10
 
 **13. gzip Command**
+
 The gzip command is used to truncate the file size. It is a compressing tool. It replaces the original file by the compressed file having '.gz' extension.
 
 gzip file1 file2 file3
 
 **14. gunzip Command**
+
 The gunzip command is used to decompress a file. It is a reverse operation of gzip command.
 
 gunzip file1 file2 file3
 
 **15. exit Command**
+
 the exit command is used to exit from the current shell. It takes a parameter as a number and exits the shell with a return of status number.
 
 exit
 
 **16. ssh Command**
+
 Linux ssh command is used to create a remote connection through the ssh protocol.
 
 ssh user_name@host(IP/Domain_name)

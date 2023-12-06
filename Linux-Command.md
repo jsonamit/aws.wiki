@@ -31,3 +31,7 @@ rmdir dir_name
 nano
 
 after type nano press enter then write your content.after typed all content press ctrl+x then press y. after verse give the file name with extension.
+
+**9. The cp and mv commands**
+
+cp <source> <destination>

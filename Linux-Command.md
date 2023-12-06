@@ -1,6 +1,6 @@
 **1. Unrar file**
 
-unrar x volname.part001.rar /dir1/*
+`unrar x volname.part001.rar /dir1/*`
 
 **2. For checking dir**
 

@@ -72,3 +72,7 @@ the exit command is used to exit from the current shell. It takes a parameter as
 Linux ssh command is used to create a remote connection through the ssh protocol.
 
 `ssh user_name@host(IP/Domain_name)`
+
+**17. Directory permissions in Linux**
+
+`chmod +rwx (filename to add permissions)`

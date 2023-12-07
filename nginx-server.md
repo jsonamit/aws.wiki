@@ -24,15 +24,54 @@
 
 `systemctl status nginx`
 
-**3. – To stop your web server**
+**4. – To stop your web server**
 
 `sudo systemctl stop nginx`
 
-**4. – To start your web server**
+**5. – To start your web server**
 
 `sudo systemctl start nginx`
 
-**5. – To stop then start your web server**
+**6. – To stop then start your web server**
 
 `sudo systemctl restart nginx`
 
+**7. – To reload web server**
+
+`sudo systemctl reload nginx`
+
+**8 – Setting Up Server Blocks (Recommended)**
+
+`sudo mkdir -p /var/www/your_domain/html`
+
+**9 - Next, assign ownership of the directory with the $USER environment variable**
+
+`sudo chown -R $USER:$USER /var/www/your_domain/html`
+
+**10 - create a sample index.html page using nano or your favorite editor**
+
+`sudo nano /var/www/your_domain/html/index.html`
+
+<img width="663" alt="image" src="https://github.com/jsonamit/aws/assets/24407167/f447a58a-c21c-4fad-bca0-34e19748544d">
+
+**For Nginx to serve this content, it’s necessary to create a server block with the correct directives. Instead of modifying the default configuration file directly, let’s make a new one at `/etc/nginx/sites-available/your_domain`**
+
+`sudo nano /etc/nginx/sites-available/your_domain`
+
+    server {
+        listen 80;
+        listen [::]:80;
+
+        root /var/www/your_domain/html;
+        index index.html index.htm index.nginx-debian.html;
+
+        server_name your_domain www.your_domain;
+
+        location / {
+                try_files $uri $uri/ =404;
+        }
+    }
+
+**Next, let’s enable the file by creating a link from it to the sites-enabled directory, which Nginx reads from during startup:**
+
+`sudo ln -s /etc/nginx/sites-available/your_domain /etc/nginx/sites-enabled/`

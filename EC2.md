@@ -39,4 +39,17 @@
 
 `sudo apt install apache2 -y`
 
+**Verify Apache Installation**
+
+* Check if Apache is running by accessing your EC2 instance's public IP address in a web browser. You should see the Apache test page.
+
+**Upload Your HTML File**
+
+* You need to place your HTML file in the web server's root directory.
+* For Amazon Linux, the default directory is /var/www/html/.
+
+**Access Your HTML File**
+
+`http://your-ec2-public-ip/your-file.html`
+
 

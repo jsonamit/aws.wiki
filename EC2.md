@@ -1,1 +1,17 @@
-Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud.
+**To connect to an AWS EC2 instance using a .pem file (private key file), you'll typically use SSH (Secure Shell) from a Unix-like terminal (Linux, macOS) or a tool like PuTTY on Windows. Here’s a step-by-step guide for each platform:**
+
+**Step 1 : Open a Terminal**
+
+**Step 2 : Change Permissions of the .pem File**
+`chmod 400 path/to/your-key-file.pem`
+
+**Step 3 : Connect to the EC2 Instance**
+`ssh -i path/to/your-key-file.pem username@ec2-public-ip`
+`ssh -i /path/to/your-key-file.pem ec2-user@ec2-203-0-113-25.compute-1.amazonaws.com`
+
+**Note: The username varies depending on the AMI you used**
+* For Amazon Linux or Amazon Linux 2: **ec2-user**
+* For Ubuntu: **ubuntu**
+* For CentOS: **centos**
+* For Debian: **admin** or **root**
+* For RHEL: **ec2-user** or **root**

@@ -32,6 +32,7 @@
 **Install Apache Web Server**
 
 * For Amazon Linux:
+
 `sudo yum install httpd -y`
 
 * For Ubuntu:

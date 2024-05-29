@@ -18,3 +18,24 @@
 * For CentOS: **centos**
 * For Debian: **admin** or **root**
 * For RHEL: **ec2-user** or **root**
+
+**To run an HTML file on your AWS EC2 instance, you need to set up a web server. Here's how you can do it using Apache on a Linux-based EC2 instance (e.g., Amazon Linux, Ubuntu).**
+
+**For Amazon Linux**
+
+`sudo yum update -y`
+
+**For Ubuntu:**
+
+`sudo apt update`
+
+**Install Apache Web Server**
+
+* For Amazon Linux:
+`sudo yum install httpd -y`
+
+* For Ubuntu:
+
+`sudo apt install apache2 -y`
+
+

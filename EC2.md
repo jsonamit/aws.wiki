@@ -3,13 +3,16 @@
 **Step 1 : Open a Terminal**
 
 **Step 2 : Change Permissions of the .pem File**
+
 `chmod 400 path/to/your-key-file.pem`
 
 **Step 3 : Connect to the EC2 Instance**
+
 `ssh -i path/to/your-key-file.pem username@ec2-public-ip`
 `ssh -i /path/to/your-key-file.pem ec2-user@ec2-203-0-113-25.compute-1.amazonaws.com`
 
 **Note: The username varies depending on the AMI you used**
+
 * For Amazon Linux or Amazon Linux 2: **ec2-user**
 * For Ubuntu: **ubuntu**
 * For CentOS: **centos**
